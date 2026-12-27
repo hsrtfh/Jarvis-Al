@@ -1,0 +1,6 @@
+Bu klasördeki yazı tipi ve ses dosyaları ayrı ücretli lisanslı olduğu için açık kaynak pakete konmadı.
+Uygulama onlarsız da çalışır: sistemin yazı tipini kullanır, efekt sesleri çalmaz.
+İstersen kendi .mp3 seslerini SFX klasörüne aynı adlarla koyabilirsin (Start, HUD, Think, Done, Error).
+
+The fonts and sound effects are separately licensed and are not included in this open-source package.
+The app still runs without them (system font, no sound effects).
